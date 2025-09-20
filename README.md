@@ -1,0 +1,1 @@
+Lambda para notificar a través de SES reportes diarios de creditos aprobados, usando plantillas Handlebars.

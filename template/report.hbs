@@ -1,0 +1,50 @@
+<html lang='es'>
+	<head>
+		<meta charset='UTF-8' />
+		<meta name='viewport' content='width=device-width, initial-scale=1.0' />
+		<title>Reporte Diario de Créditos Aprobados</title>
+	</head>
+	<body style='margin: 0; padding: 20px; font-family: Arial, sans-serif; background-color: #f5f5f5;'>
+
+		<div
+			style='max-width: 500px; margin: 0 auto; background-color: white; border-radius: 8px; padding: 30px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);'
+		>
+
+			<!-- Header -->
+			<div style='text-align: center; border-bottom: 2px solid #e9ecef; padding-bottom: 20px; margin-bottom: 30px;'>
+				<h1 style='color: #333; margin: 0; font-size: 22px;'>📊 Reporte Diario de Créditos</h1>
+				<p style='color: #666; margin: 10px 0 0; font-size: 14px;'>
+					<script>document.write(new Date().toLocaleDateString('es-CO'));</script>
+				</p>
+			</div>
+
+			<!-- Métricas -->
+			<div style='margin-bottom: 30px;'>
+
+				<!-- Total Créditos -->
+				<div
+					style='background-color: #f8f9fa; border: 1px solid #dee2e6; border-radius: 6px; padding: 20px; margin-bottom: 15px; text-align: center;'
+				>
+					<p style='margin: 0 0 8px; font-size: 14px; color: #666; font-weight: bold;'>TOTAL DE CRÉDITOS APROBADOS</p>
+					<h2 style='margin: 0; font-size: 32px; color: #28a745; font-weight: bold;'>{{totalApprovedCredits}}</h2>
+				</div>
+
+				<!-- Valor Total -->
+				<div
+					style='background-color: #f8f9fa; border: 1px solid #dee2e6; border-radius: 6px; padding: 20px; text-align: center;'
+				>
+					<p style='margin: 0 0 8px; font-size: 14px; color: #666; font-weight: bold;'>VALOR TOTAL ACUMULADO</p>
+					<h2 style='margin: 0; font-size: 26px; color: #007bff; font-weight: bold;'>{{totalAmountApproved}}</h2>
+				</div>
+
+			</div>
+
+			<!-- Footer -->
+			<div style='text-align: center; border-top: 1px solid #e9ecef; padding-top: 20px; color: #999; font-size: 12px;'>
+				<p style='margin: 0;'>Reporte generado automáticamente</p>
+			</div>
+
+		</div>
+
+	</body>
+</html>
